@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{t as e}from"./w450HoOm.js";import{It as t,Xt as n,ft as r,ht as i,st as a,t as o,vt as s,yt as c}from"#entry";var l={};function u(o,l){let u=e;return t(),i(a,null,[c(u,null,{default:n(()=>[...l[0]||=[s(`项目列表`,-1)]]),_:1}),l[1]||=r(`main`,{class:`min-h-screen pt-16`},[r(`section`,{class:`my-container overflow-hidden py-16`},[r(`h1`,{class:`width-full text-center text-3xl font-medium`},`项目列表`)])],-1)],64)}var d=o(l,[[`render`,u]]);export{d as default};

@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{n as e,t}from"./KkdL_zUa.js";import{It as n,ht as r,st as i,t as a,yt as o,zt as s}from"#entry";var c={};function l(a,c){let l=e,u=t;return n(),r(i,null,[o(l,{class:`bg-white dark:bg-gray-900`}),s(a.$slots,`default`),o(u)],64)}var u=a(c,[[`render`,l]]);export{u as default};

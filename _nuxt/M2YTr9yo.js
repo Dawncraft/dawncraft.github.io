@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{t as e}from"./w450HoOm.js";import{t}from"./B0ji4tsG.js";import{It as n,Xt as r,ft as i,ht as a,s as o,st as s,vt as c,yt as l}from"#entry";import"./BoIGozAS.js";var u={class:`max-h-full`},d={__name:`chatbot`,setup(d){let f=o(`routerPaths`);return f.value=[{name:`聊天机器人管理`}],(o,d)=>{let f=e,p=t;return n(),a(s,null,[l(f,null,{default:r(()=>[...d[0]||=[c(`聊天机器人管理`,-1)]]),_:1}),i(`main`,u,[l(p,{class:`flex flex-col`},{default:r(()=>[...d[1]||=[i(`h1`,null,`机器人设置`,-1)]]),_:1})])],64)}}};export{d as default};
