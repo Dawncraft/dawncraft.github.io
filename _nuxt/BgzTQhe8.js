@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+var e=[{value:`public`,label:`公开`},{value:`password`,label:`加密访问`},{value:`private`,label:`仅自己可见`}],t={published:{label:`已发布`,type:`success`},scheduled:{label:`定时发布`,type:`warning`},draft:{label:`草稿`,type:`info`}};export{e as n,t};

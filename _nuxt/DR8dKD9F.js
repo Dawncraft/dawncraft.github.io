@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{Vr as e,ea as t,ei as n,t as r}from"#entry";var i=()=>{let i=n(`token`,``),a=e(`account`,()=>null);return t(()=>{if(a.value)return a.value.name;try{return r(i.value).name||``}catch{return``}})};export{i as t};

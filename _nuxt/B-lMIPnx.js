@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{t as e}from"./CFpNR-UT.js";import{Da as t,Ha as n,Yi as r,bo as i,ia as a,ka as o,na as s,sa as c,ta as l}from"#entry";var u={__name:`ConsoleCopyrightHint`,setup(u){let d=[{name:`%title%`,label:`文章标题`},{name:`%author%`,label:`作者`},{name:`%url%`,label:`文章地址`},{name:`%link%`,label:`文章地址（链接）`}];return(u,f)=>{let p=e;return t(),s(p,null,{default:n(()=>[f[0]||=c(` 每行一句，支持 Markdown，留空则不显示 `,-1),(t(),a(r,null,o(d,e=>l(`p`,{key:e.name},[l(`code`,null,i(e.name),1),c(` `+i(e.label),1)])),64))]),_:1})}}};export{u as t};

@@ -1,0 +1,3 @@
+//# allFunctionsCalledOnLoad
+const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["./Dhh62i5n.js","./Dj7NAM7r.js"])))=>i.map(i=>d[i]);
+import{a as e}from"./Dj7NAM7r.js";import{xi as t}from"#entry";var n={mermaid:`Mermaid 图表`,echarts:`ECharts 图表`,wavedrom:`数字波形图`,abc:`五线谱`,graphviz:`Graphviz 图`,dot:`Graphviz 图`,plantuml:`PlantUML 图`,puml:`PlantUML 图`};async function r(n){let{default:r}=await t(async()=>{let{default:t}=await import(`./Dhh62i5n.js`).then(t=>e(t.default,1));return{default:t}},__vite__mapDeps([0,1]),import.meta.url),i=r.parse(n);if(!i||typeof i!=`object`||Array.isArray(i))throw Error(`配置必须是一个 JSON 对象`);return i}export{r as n,n as t};

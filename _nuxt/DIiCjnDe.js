@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{t as e}from"./nAR9aRGF.js";import{Aa as t,Da as n,ca as r,ia as i,ta as a}from"#entry";var o={class:`inline-flex items-center gap-1.5`},s={__name:`MetaItem`,props:{icon:{type:String,required:!0}},setup(s){return(c,l)=>{let u=e;return n(),i(`span`,o,[r(u,{class:`shrink-0 text-[1.15em]`,name:s.icon},null,8,[`name`]),a(`span`,null,[t(c.$slots,`default`)])])}}};export{s as t};

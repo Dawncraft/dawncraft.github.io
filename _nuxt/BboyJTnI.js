@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{Gr as e,O as t,Za as n}from"#entry";var r=()=>{let r=t(),i=n(!1),{remaining:a,start:o}=e(0);return{sending:i,remaining:a,send:async function(e){i.value=!0;try{let t=await r(`/sendVerifyCode`,{method:`POST`,body:e});return t.code===0&&o(60),t}catch{return null}finally{i.value=!1}}}};export{r as t};

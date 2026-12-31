@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{t as e}from"./DG-QspYw.js";function t(t,{long:n=!1}={}){if(!t)return``;let r=new Date(t);return Number.isNaN(r.getTime())?``:r.toLocaleDateString(`zh-CN`,n?{timeZone:e,year:`numeric`,month:`long`,day:`numeric`}:{timeZone:e,year:`numeric`,month:`2-digit`,day:`2-digit`})}function n(e){if(!e)return``;let t=new Date(e);return Number.isNaN(t.getTime())?``:t.toLocaleString(`zh-CN`,{year:`numeric`,month:`2-digit`,day:`2-digit`,hour:`2-digit`,minute:`2-digit`,hour12:!1})}export{n,t};

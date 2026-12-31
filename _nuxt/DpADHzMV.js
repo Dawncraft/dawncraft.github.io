@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{r as e}from"./Dj7NAM7r.js";import{Aa as t,Da as n,ia as r}from"#entry";import{t as i}from"./BmP83cE4.js";var a=e({default:()=>c}),o={},s={class:`not-prose my-6 rounded-lg border border-dashed border-gray-300 p-4 text-sm text-gray-500 dark:border-gray-600`},c=Object.assign(i(o,[[`render`,function(e,i){return n(),r(`p`,s,[t(e.$slots,`default`)])}]]),{__name:`InvalidCard`});export{a as n,c as t};

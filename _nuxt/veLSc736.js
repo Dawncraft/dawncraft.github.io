@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{t as e}from"./kYEoQ5mL.js";import{t}from"./uCxTyH56.js";import{Da as n,Ha as r,Vr as i,Yi as a,ca as o,ia as s,sa as c,ta as l}from"#entry";import"./BaZCWLG3.js";var u={class:`max-h-full`},d={__name:`chatbot`,setup(d){let f=i(`routerPaths`);return f.value=[{name:`聊天机器人管理`}],(i,d)=>{let f=e,p=t;return n(),s(a,null,[o(f,null,{default:r(()=>[...d[0]||=[c(`聊天机器人管理`,-1)]]),_:1}),l(`main`,u,[o(p,{shadow:`never`,class:`flex flex-col`},{default:r(()=>[...d[1]||=[l(`h1`,null,`机器人设置`,-1)]]),_:1})])],64)}}};export{d as default};

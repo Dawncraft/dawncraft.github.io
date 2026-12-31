@@ -1,0 +1,1 @@
+import{Aa as e,Da as t,ia as n}from"#entry";var r={class:`tabs-item`},i={__name:`TabsItem`,props:{label:{type:String,default:``}},setup(i){return(i,a)=>(t(),n(`div`,r,[e(i.$slots,`default`)]))}};export{i as default};

@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{Ir as e,Nr as t}from"#entry";var n=/\s/,r=/^\s+/;function i(e){return e&&e.slice(0,function(e){for(var t=e.length;t--&&n.test(e.charAt(t)););return t}(e)+1).replace(r,``)}var a=NaN,o=/^[-+]0x[0-9a-f]+$/i,s=/^0b[01]+$/i,c=/^0o[0-7]+$/i,l=parseInt;function u(n){if(typeof n==`number`)return n;if(e(n))return a;if(t(n)){var r=typeof n.valueOf==`function`?n.valueOf():n;n=t(r)?r+``:r}if(typeof n!=`string`)return n===0?n:+n;n=i(n);var u=s.test(n);return u||c.test(n)?l(n.slice(2),u?2:8):o.test(n)?a:+n}export{u as t};

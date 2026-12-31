@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{i as e}from"./CpOdSf8X.js";import{Da as t,ia as n,ta as r}from"#entry";var i={class:`min-h-screen pt-16`},a={__name:`index`,setup(a){return e({title:`项目列表`,description:`曙光工艺工作室开源与自研项目列表，包含《战争冒险》像素 RPG、多平台聊天机器人框架与 Minecraft 磁学 Mod 等。`,path:`/project`}),(e,a)=>(t(),n(`main`,i,[...a[0]||=[r(`section`,{class:`my-container overflow-hidden py-16`},[r(`h1`,{class:`width-full text-center text-3xl font-medium`},`项目列表`)],-1)]]))}};export{a as default};

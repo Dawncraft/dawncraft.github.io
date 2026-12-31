@@ -1,0 +1,1 @@
+import{Aa as e,Da as t,_a as n,ia as r,ta as i}from"#entry";var a={class:`my-7 overflow-x-auto print:overflow-visible`},o=Object.assign({inheritAttrs:!1},{__name:`ProseTable`,setup(o){return(o,s)=>(t(),r(`div`,a,[i(`table`,n(o.$attrs,{class:`my-0 [&_th]:break-keep`}),[e(o.$slots,`default`)],16)]))}});export{o as default};

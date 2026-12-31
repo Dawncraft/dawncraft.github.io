@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{Ei as e,Qr as t,ro as n}from"#entry";import{t as r}from"./DIgqzy7v.js";var i=i=>{t(`beforeunload`,e=>{n(i)&&(e.preventDefault(),e.returnValue=``)}),e(()=>!n(i)||r(`有未保存的修改，确定要离开吗？`,`提示`,`离开`,{cancelButtonText:`留下`}))};export{i as t};

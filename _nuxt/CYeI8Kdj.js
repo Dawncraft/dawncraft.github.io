@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{Vr as e}from"#entry";var t=e=>({page:e,ok:{},focus:``,email:``,name:``,failed:!1,sent:0,finished:!1,guest:!1}),n=n=>{let r=e(`house`,()=>t());return n&&(r.value=t(n)),r};export{n as t};

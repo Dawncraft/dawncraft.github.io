@@ -1,0 +1,1 @@
+import{Da as e,ia as t}from"#entry";import{t as n}from"./BmP83cE4.js";var r=Object.assign(n({},[[`render`,function(n,r){return e(),t(`hr`)}]]),{__name:`ProseHr`});export{r as default};

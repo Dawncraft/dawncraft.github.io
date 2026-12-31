@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{i as e}from"./CpOdSf8X.js";import{Da as t,ia as n,ta as r}from"#entry";var i={class:`min-h-screen pt-16 divide-y divide-gray-200 dark:divide-gray-700`},a={__name:`join`,setup(a){return e({title:`加入我们`,description:`曙光工艺工作室招募游戏策划、程序、美工及热爱创作的小伙伴，欢迎加入交流群一起折腾有趣的项目。`,path:`/join`}),(e,a)=>(t(),n(`main`,i,[...a[0]||=[r(`section`,{class:`my-container overflow-hidden py-16`},[r(`h1`,{class:`width-full text-center text-3xl font-medium`},`加入我们`),r(`p`,{class:`width-full mt-6 text-center`},`招人，啥都招，摸鱼吹水的也行`)],-1)]]))}};export{a as default};

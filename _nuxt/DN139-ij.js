@@ -1,0 +1,1 @@
+import{Aa as e,Da as t,ia as n}from"#entry";import{t as r}from"./BmP83cE4.js";var i={},a={class:`timeline`},o=Object.assign(r(i,[[`render`,function(r,i){return t(),n(`div`,a,[e(r.$slots,`default`)])}]]),{__name:`Timeline`});export{o as default};
